@@ -9,7 +9,12 @@ let initialized = false;
 export function initAnalytics() {
   if (initialized) return;
   initialized = true;
-  amplitude.add(sessionReplayPlugin({ sampleRate: 1, privacyConfig: { defaultMaskLevel: 'conservative' } }));
+  amplitude.add(sessionReplayPlugin({ sampleRate: 1, privacyConfig: {
+    defaultMaskLevel: 'conservative',
+    // Only static product copy and synthetic public markets are readable.
+    // Account details, notifications and all form inputs keep conservative masking.
+    unmaskSelector: ['.logo', '.announcement', '.brand-tagline', '.top-nav', '.side-link', '.sidebar-card', '.sidebar-foot', '.nav-label', '.hero', '.next-up', '.quick-categories', '.section-heading', '.market-card', '.page-title', '.event-hero', '.result-card', '.perks-banner', '.welcome-card', '.footer', '.slip-title', '.slip-tabs', '.empty-slip', '.slip-selection', '.play-safely', '.slip-disclaimer', '.form-heading', '.progress-steps'],
+  } }));
   amplitude.init(API_KEY, { serverZone: 'US', autocapture: { pageViews: true, sessions: true, attribution: true, elementInteractions: true, formInteractions: false }, defaultTracking: { sessions: true }, flushIntervalMillis: 1000 });
 }
 export function identifyCustomer(id: string, properties: Properties = {}) {

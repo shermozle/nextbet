@@ -46,7 +46,7 @@ The script writes local `data/` files, validates lifecycle order and wallet reco
 
 The event contract is implemented in `src/nextbet/NextbetApp.tsx` and mirrored by the generator. Every product event is marked `synthetic`, with `dataset`, `data_origin`, `device_type`, `acquisition_source`, `surface`, and AUD currency. `event_source: simulated_server` distinguishes the demo's financial/identity outcomes from client behaviour; real implementations send authoritative outcomes from their servers.
 
-Session Replay records current browser sessions at 100% sampling, using conservative masking. Historical HTTP events do not create historical replay recordings. The form is additionally marked `amp-mask`. No name, email, date of birth, address or payment details are explicitly sent as event/user properties.
+Session Replay records current browser sessions at 100% sampling, using conservative masking with a narrow allowlist for public product copy and synthetic market labels. Historical HTTP events do not create historical replay recordings. Signup and login forms are additionally marked `amp-mask`. No name, email, date of birth, address or payment details are explicitly sent as event/user properties.
 
 ## Braze story
 
