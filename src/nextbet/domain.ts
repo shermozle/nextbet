@@ -29,7 +29,10 @@ export function settleBet(bet: Bet, markets: Market[], at: string): Bet {
   const outcomes = legs.map(({ leg, market }) => market!.selections.find(s => s.id === leg.selectionId)?.outcome);
   if (outcomes.some(o => !o)) return bet;
   const status = outcomes.includes('lost') ? 'lost' : outcomes.every(o => o === 'void') ? 'void' : 'won';
-  const settledOdds = legs.reduce((v, { leg }, i) => v * (outcomes[i] === 'void' ? 1 : leg.odds), 1);
+  // Honour the accepted quote; only reprice when a void leg is removed.
+  const settledOdds = outcomes.includes('void')
+    ? round(legs.reduce((v, { leg }, i) => v * (outcomes[i] === 'void' ? 1 : leg.odds), 1))
+    : bet.odds;
   return { ...bet, status, payout: status === 'lost' ? 0 : round(bet.stake * settledOdds), settledAt: at };
 }
 export function settleCustomer(customer: Customer, markets: Market[], at: string) {

@@ -18,10 +18,10 @@ const bets=[{id:'win',stake:10,legs:[leg(open[0])],odds:1.72,status:'pending',pa
 const ready=markets.map(m=>({...m,status:'resulted'}));
 const settled=settleCustomer({...c,balance:60,bets},ready,'2026-12-03T02:00:00Z');
 assert.deepEqual(settled.customer.bets.map(b=>b.status),['won','lost','won','void']);
-assert.deepEqual(settled.customer.bets.map(b=>b.payout),[17.2,0,31.82,10]);
-assert.equal(settled.customer.balance,119.02);
+assert.deepEqual(settled.customer.bets.map(b=>b.payout),[17.2,0,31.8,10]);
+assert.equal(settled.customer.balance,119);
 const twice=settleCustomer(settled.customer,ready,'2026-12-03T02:01:00Z');
-assert.equal(twice.settled.length,0);assert.equal(twice.customer.balance,119.02);assert.equal(twice.customer.transactions.length,3);
+assert.equal(twice.settled.length,0);assert.equal(twice.customer.balance,119);assert.equal(twice.customer.transactions.length,3);
 const pending=settleCustomer({...c,bets:[bets[2]]},markets,'2026-12-03T02:00:00Z');assert.equal(pending.settled.length,0);
 const partialVoid=structuredClone(ready);partialVoid.find(m=>m.id===open[1].id).selections.forEach(s=>s.outcome='void');
 const reduced=settleCustomer({...c,bets:[bets[2]]},partialVoid,'2026-12-03T02:00:00Z');assert.equal(reduced.customer.bets[0].payout,17.2);
