@@ -52,7 +52,20 @@ Session Replay records current browser sessions at 100% sampling, using conserva
 
 Map the stable Amplitude customer ID to Braze `external_id`. Cohort export only matches profiles already in Braze. Show a registered-without-first-deposit cohort, with marketing consent and self-exclusion/risk suppression enforced. The historical dataset includes suppression properties. The demo account UI supports marketing opt-out; production self-exclusion and risk decisions remain server-owned.
 
-No Braze destination credentials are shipped and no campaigns are sent. Funnel-derived cohorts need scheduled sync; do not promise real-time sync for unsupported cohort conditions. Measure subsequent in-app conversion without claiming Currents message telemetry or causal lift.
+No Braze destination credentials are shipped and no campaigns are sent. Funnel-derived cohorts need scheduled sync; do not promise real-time sync for unsupported cohort conditions. The round-trip extension imports explicitly synthetic Currents-style message events and product outcomes to demonstrate measurement. It does not claim an active Braze integration or actual Nextbet lift.
+
+### Round-trip synthetic wave
+
+`scripts/braze-roundtrip.mjs` adds a separate deterministic dataset to the original backfill, reusing existing customer IDs. It selects 400 customers eligible at entry on 23 November: 300 assigned to onboarding assistance and 100 to a no-message holdout. All seven-day windows are complete. Events include Canvas entry, email send/delivery/open/click/bounce/unsubscribe, first deposit and settled bets. Friendly event names are normalized demo labels; `source_event` identifies the corresponding Currents event family.
+
+```sh
+node scripts/braze-roundtrip.mjs
+AMPLITUDE_API_KEY=<project-key> node scripts/braze-roundtrip.mjs --send
+```
+
+Retain `data/braze-roundtrip-checkpoint.json`; repeated sends resume rather than reupload. The original backfill is not regenerated or overwritten. Illustrative first-deposit conversion is 90/300 (30%) versus 15/100 (15%). These deliberately constructed outcomes explain holdout measurement, not a real experiment or customer result. Clicking-to-conversion is descriptive; compare all assigned users to discuss incremental impact. Converted and unsubscribed users update the properties used by the original audience.
+
+Production integration requires outbound cohort sync plus inbound [Braze Currents](https://www.amplitude.com/docs/data/source-catalog/braze), with matching Amplitude user ID and Braze external ID. No Braze credentials or live messages are involved in this demo.
 
 ## What is intentionally simulated
 
