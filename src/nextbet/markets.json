@@ -1,0 +1,418 @@
+[
+  {
+    "id": "nba-bos-ny",
+    "sport": "Basketball",
+    "league": "NBA",
+    "title": "Boston Celtics v New York Knicks",
+    "subtitle": "Tomorrow · 11:30 AEDT",
+    "startsAt": "2026-12-04T11:30:00+11:00",
+    "result": "112 – 104",
+    "status": "open",
+    "featured": true,
+    "selections": [
+      {
+        "id": "nba-bos-ny-1",
+        "name": "Boston Celtics",
+        "odds": 1.72,
+        "outcome": "won"
+      },
+      {
+        "id": "nba-bos-ny-2",
+        "name": "New York Knicks",
+        "odds": 2.15,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "nbl-syd-per",
+    "sport": "Basketball",
+    "league": "NBL",
+    "title": "Sydney Kings v Perth Wildcats",
+    "subtitle": "Tonight · 19:30 AEDT",
+    "startsAt": "2026-12-03T19:30:00+11:00",
+    "result": "94 – 88",
+    "status": "open",
+    "featured": true,
+    "selections": [
+      {
+        "id": "nbl-syd-per-1",
+        "name": "Sydney Kings",
+        "odds": 1.85,
+        "outcome": "won"
+      },
+      {
+        "id": "nbl-syd-per-2",
+        "name": "Perth Wildcats",
+        "odds": 1.95,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "al-syd-mel",
+    "sport": "Football",
+    "league": "A-League",
+    "title": "Sydney FC v Melbourne Victory",
+    "subtitle": "Tomorrow · 19:45 AEDT",
+    "startsAt": "2026-12-04T19:45:00+11:00",
+    "result": "2 – 1",
+    "status": "open",
+    "featured": true,
+    "selections": [
+      {
+        "id": "al-syd-mel-1",
+        "name": "Sydney FC",
+        "odds": 2.15,
+        "outcome": "won"
+      },
+      {
+        "id": "al-syd-mel-2",
+        "name": "Draw",
+        "odds": 3.4,
+        "outcome": "lost"
+      },
+      {
+        "id": "al-syd-mel-3",
+        "name": "Melbourne Victory",
+        "odds": 3.1,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "cricket-aus-nz",
+    "sport": "Cricket",
+    "league": "International T20",
+    "title": "Australia v New Zealand",
+    "subtitle": "Saturday · 18:10 AEDT",
+    "startsAt": "2026-12-05T18:10:00+11:00",
+    "result": "Australia won by 6 wickets",
+    "status": "open",
+    "featured": true,
+    "selections": [
+      {
+        "id": "cricket-aus-nz-1",
+        "name": "Australia",
+        "odds": 1.55,
+        "outcome": "won"
+      },
+      {
+        "id": "cricket-aus-nz-2",
+        "name": "New Zealand",
+        "odds": 2.5,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "epl-ars-che",
+    "sport": "Football",
+    "league": "Premier League",
+    "title": "Arsenal v Chelsea",
+    "subtitle": "Sunday · 03:30 AEDT",
+    "startsAt": "2026-12-06T03:30:00+11:00",
+    "result": "1 – 1",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "epl-ars-che-1",
+        "name": "Arsenal",
+        "odds": 1.9,
+        "outcome": "lost"
+      },
+      {
+        "id": "epl-ars-che-2",
+        "name": "Draw",
+        "odds": 3.6,
+        "outcome": "won"
+      },
+      {
+        "id": "epl-ars-che-3",
+        "name": "Chelsea",
+        "odds": 3.8,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "nfl-buf-kc",
+    "sport": "American Football",
+    "league": "NFL",
+    "title": "Buffalo Bills v Kansas City Chiefs",
+    "subtitle": "Monday · 08:25 AEDT",
+    "startsAt": "2026-12-07T08:25:00+11:00",
+    "result": "27 – 24",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "nfl-buf-kc-1",
+        "name": "Buffalo Bills",
+        "odds": 1.8,
+        "outcome": "won"
+      },
+      {
+        "id": "nfl-buf-kc-2",
+        "name": "Kansas City Chiefs",
+        "odds": 2.05,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "race-randwick",
+    "sport": "Racing",
+    "league": "Thoroughbreds",
+    "title": "Randwick · Race 4",
+    "subtitle": "Benchmark 72 · 1,400m · Good 4",
+    "startsAt": "2026-12-03T14:20:00+11:00",
+    "result": "1st: Harbour Light · 2nd: Last Horizon · 3rd: Silver Signal",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "race-randwick-1",
+        "name": "Harbour Light",
+        "odds": 3.4,
+        "outcome": "won"
+      },
+      {
+        "id": "race-randwick-2",
+        "name": "Last Horizon",
+        "odds": 4.6,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-randwick-3",
+        "name": "Silver Signal",
+        "odds": 5.5,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-randwick-4",
+        "name": "Northbound",
+        "odds": 8,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "race-flemington",
+    "sport": "Racing",
+    "league": "Thoroughbreds",
+    "title": "Flemington · Race 6",
+    "subtitle": "Summer Sprint · 1,200m · Good 3",
+    "startsAt": "2026-12-03T15:40:00+11:00",
+    "result": "1st: Lime Lightning · 2nd: First Edition · 3rd: Bold Intent",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "race-flemington-1",
+        "name": "First Edition",
+        "odds": 2.8,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-flemington-2",
+        "name": "Lime Lightning",
+        "odds": 4.2,
+        "outcome": "won"
+      },
+      {
+        "id": "race-flemington-3",
+        "name": "Bold Intent",
+        "odds": 6,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-flemington-4",
+        "name": "City Circuit",
+        "odds": 9.5,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "race-eagle",
+    "sport": "Racing",
+    "league": "Thoroughbreds",
+    "title": "Eagle Farm · Race 3",
+    "subtitle": "Class 2 · 1,600m · Soft 5",
+    "startsAt": "2026-12-03T14:55:00+11:00",
+    "result": "1st: Pacific Drive · 2nd: Golden Hour",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "race-eagle-1",
+        "name": "Pacific Drive",
+        "odds": 2.9,
+        "outcome": "won"
+      },
+      {
+        "id": "race-eagle-2",
+        "name": "Golden Hour",
+        "odds": 3.8,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-eagle-3",
+        "name": "Blue Current",
+        "odds": 5.5,
+        "outcome": "lost"
+      },
+      {
+        "id": "race-eagle-4",
+        "name": "Southern Star",
+        "odds": 11,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "grey-wenty",
+    "sport": "Racing",
+    "league": "Greyhounds",
+    "title": "Wentworth Park · Race 5",
+    "subtitle": "Grade 5 · 520m",
+    "startsAt": "2026-12-03T20:15:00+11:00",
+    "result": "1st: Quick Signal · 2nd: Flash Point",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "grey-wenty-1",
+        "name": "Quick Signal",
+        "odds": 2.6,
+        "outcome": "won"
+      },
+      {
+        "id": "grey-wenty-2",
+        "name": "Flash Point",
+        "odds": 3.4,
+        "outcome": "lost"
+      },
+      {
+        "id": "grey-wenty-3",
+        "name": "Night Shift",
+        "odds": 5.5,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "harness-menangle",
+    "sport": "Racing",
+    "league": "Harness",
+    "title": "Menangle · Race 2",
+    "subtitle": "Pace · 1,609m",
+    "startsAt": "2026-12-03T18:05:00+11:00",
+    "result": "1st: Smooth Operator · 2nd: One More Lap",
+    "status": "open",
+    "featured": false,
+    "selections": [
+      {
+        "id": "harness-menangle-1",
+        "name": "Smooth Operator",
+        "odds": 2.3,
+        "outcome": "won"
+      },
+      {
+        "id": "harness-menangle-2",
+        "name": "One More Lap",
+        "odds": 3.6,
+        "outcome": "lost"
+      },
+      {
+        "id": "harness-menangle-3",
+        "name": "Home Straight",
+        "odds": 5.2,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "past-nba",
+    "sport": "Basketball",
+    "league": "NBA",
+    "title": "Los Angeles Lakers v Denver Nuggets",
+    "subtitle": "Yesterday · Full time",
+    "startsAt": "2026-12-02T13:00:00+11:00",
+    "result": "108 – 116",
+    "status": "resulted",
+    "featured": false,
+    "selections": [
+      {
+        "id": "past-nba-1",
+        "name": "Los Angeles Lakers",
+        "odds": 2.1,
+        "outcome": "lost"
+      },
+      {
+        "id": "past-nba-2",
+        "name": "Denver Nuggets",
+        "odds": 1.75,
+        "outcome": "won"
+      }
+    ]
+  },
+  {
+    "id": "past-race",
+    "sport": "Racing",
+    "league": "Thoroughbreds",
+    "title": "Sandown · Race 7",
+    "subtitle": "Yesterday · Final result",
+    "startsAt": "2026-12-02T16:40:00+11:00",
+    "result": "1st: Open Horizon · 2nd: Daybreak · 3rd: Blue Moon",
+    "status": "resulted",
+    "featured": false,
+    "selections": [
+      {
+        "id": "past-race-1",
+        "name": "Open Horizon",
+        "odds": 3.8,
+        "outcome": "won"
+      },
+      {
+        "id": "past-race-2",
+        "name": "Daybreak",
+        "odds": 4.2,
+        "outcome": "lost"
+      },
+      {
+        "id": "past-race-3",
+        "name": "Blue Moon",
+        "odds": 6,
+        "outcome": "lost"
+      }
+    ]
+  },
+  {
+    "id": "past-void",
+    "sport": "Cricket",
+    "league": "Domestic T20",
+    "title": "Brisbane v Adelaide",
+    "subtitle": "Yesterday · Abandoned",
+    "startsAt": "2026-12-02T18:10:00+11:00",
+    "result": "Match abandoned · All stakes refunded",
+    "status": "resulted",
+    "featured": false,
+    "selections": [
+      {
+        "id": "past-void-1",
+        "name": "Brisbane",
+        "odds": 1.9,
+        "outcome": "void"
+      },
+      {
+        "id": "past-void-2",
+        "name": "Adelaide",
+        "odds": 1.9,
+        "outcome": "void"
+      }
+    ]
+  }
+]
