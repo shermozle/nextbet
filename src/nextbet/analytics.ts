@@ -4,7 +4,7 @@ import { sessionReplayPlugin } from '@amplitude/plugin-session-replay-browser';
 export const API_KEY = 'f8aa3f3025af2c1dd319da17129c5279';
 export const DATASET = 'nextbet-20261203-v1';
 export type Properties = Record<string, string | number | boolean | string[] | undefined>;
-export const eventLog: { name: string; at: string; properties: Properties }[] = [];
+export const eventLog: { name: string; at: string; properties: Properties; delivery: string }[] = [];
 let initialized = false;
 export function initAnalytics() {
   if (initialized) return;
@@ -27,8 +27,11 @@ export function resetIdentity() { amplitude.reset(); }
 export function track(name: string, properties: Properties = {}) {
   const params = new URLSearchParams(location.search);
   const p: Properties = { dataset: DATASET, synthetic: true, environment: 'nextbet_demo', currency: 'AUD', surface: 'web', device_type: window.innerWidth < 768 ? 'Mobile' : 'Desktop', acquisition_source: params.get('utm_source') || 'Direct', data_origin: 'live_demo', ...properties };
-  eventLog.unshift({ name, at: new Date().toISOString(), properties: p });
+  const entry = { name, at: new Date().toISOString(), properties: p, delivery: 'Queued' };
+  eventLog.unshift(entry);
   eventLog.splice(40);
-  amplitude.track(name, p);
+  amplitude.track(name, p).promise.then(result => {
+    entry.delivery = result.code === 200 ? 'Delivered' : `Delivery ${result.code}: ${result.message}`;
+  }).catch(() => { entry.delivery = 'Delivery failed'; });
 }
 export async function flushAnalytics() { await amplitude.flush().promise; }
